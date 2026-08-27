@@ -1,0 +1,5 @@
+# Sensitive files - never push these
+send_alert.ps1
+
+# Log files - these change every run, no need to track
+output_log.txt
